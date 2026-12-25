@@ -91,7 +91,7 @@ A creative and interactive web project designed to provide an engaging user expe
 </a>
 
 <!-- Add your portfolio URL below -->
-<a href="https://crazythinker.netlify.app/">
+<a href="">
 <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
