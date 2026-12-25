@@ -19,25 +19,25 @@ React.js
 Tailwind CSS
 Git & GitHub
 📌 Featured Projects
+1. CrazyThinker
+
+An interactive web project focused on creative thinking and user engagement.
+
+Technologies: React and tailwind css
+
+View Repository
+
 1. FitPulse Pro
 
 A responsive fitness web application with an interactive user interface.
 
-Technologies: [Add your actual technologies]
-
-View Repository
-
-2. CrazyThinker
-
-An interactive web project focused on creative thinking and user engagement.
-
-Technologies: [Add your actual technologies]
+Technologies: React and tailwind css
 
 View Repository
 
 📫 Connect With Me
-LinkedIn: YOUR_LINKEDIN_URL
+LinkedIn: www.linkedin.com/in/meera-sroya/
 Portfolio: YOUR_PORTFOLIO_URL
-GitHub: YOUR_GITHUB_PROFILE_URL
+GitHub: https://github.com/Meera1355181
 
 ⭐ Thanks for visiting my profile!
